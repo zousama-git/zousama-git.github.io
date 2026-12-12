@@ -1,0 +1,142 @@
+:root {
+  --line: #475569;
+}
+
+body.light-mode {
+  --line: #cbd5e1;
+}
+
+/* Projects Timeline */
+.content--projects {
+  justify-content: flex-start;
+}
+
+.projects-container {
+  width: 100%;
+  padding: 0.5rem 0;
+}
+
+.section-title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin: 0 0 2rem;
+  letter-spacing: -0.5px;
+  color: var(--accent);
+}
+
+.timeline,
+.timeline * {
+  box-sizing: border-box;
+}
+
+.timeline {
+  position: relative;
+  padding-left: 3.5rem;
+  line-height: 1.5;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 3.5rem;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: var(--line);
+  transition: background-color 0.2s ease;
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 1.75rem;
+  padding-bottom: 2.25rem;
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0.5rem;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -5px;
+  top: 0.45rem;
+  width: 12px;
+  height: 12px;
+  background-color: var(--accent);
+  border-radius: 50%;
+  transition: background-color 0.2s ease;
+}
+
+.timeline-connector {
+  position: absolute;
+  left: -1.2rem;
+  top: 0.78rem;
+  width: 1.2rem;
+  height: 2px;
+  background-color: var(--line);
+  transition: background-color 0.2s ease;
+}
+
+.timeline-badge {
+  position: absolute;
+  left: -3.2rem;
+  top: -0.15rem;
+  width: 2rem;
+  height: 2rem;
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+  background-color: var(--bg);
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.project-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0 0 0.25rem;
+  color: var(--text);
+}
+
+.project-title a {
+  color: inherit;
+  text-decoration: underline transparent;
+  text-underline-offset: 3px;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+.project-title a:hover {
+  color: var(--accent);
+  text-decoration-color: var(--accent);
+}
+
+.project-meta {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin: 0 0 0.5rem;
+}
+
+.content .project-summary {
+  color: var(--text);
+  font-size: 0.95rem;
+  position: relative;
+  padding-left: 1rem;
+  margin: 0;
+}
+
+.project-summary::before {
+  content: "\2013";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 2.5rem;
+  font-size: 0.95rem;
+}
