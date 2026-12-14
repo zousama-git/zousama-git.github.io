@@ -1,6 +1,10 @@
 <!DOCTYPE html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; base-uri 'self'">
   <title>vezzy!</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -13,13 +17,13 @@
     </a>
 
     <nav class="header-nav">
-      <a href="assets/VMNdlovu_CV.pdf" class="header-resume-link">
-        <img src="assets/resume.svg" class="resume-icon" width="24" height="24">
+      <a href="assets/VMNdlovu_CV.pdf" class="header-resume-link" aria-label="Resume">
+        <img src="assets/resume.svg" class="resume-icon" width="24" height="24" alt="Resume">
       </a>
 
       <button id="theme-toggle" aria-label="Toggle light mode" title="Toggle theme">
-        <img src="assets/sun.svg" class="icon-sun" width="24" height="24">
-        <img src="assets/moon.svg" class="icon-moon" width="24" height="24">
+        <img src="assets/sun.svg" class="icon-sun" width="24" height="24" alt="">
+        <img src="assets/moon.svg" class="icon-moon" width="24" height="24" alt="">
       </button>
     </nav>
   </header>
