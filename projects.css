@@ -2,7 +2,7 @@
   --line: #475569;
 }
 
-body.light-mode {
+html.light-mode {
   --line: #cbd5e1;
 }
 
@@ -31,7 +31,9 @@ body.light-mode {
 
 .timeline {
   position: relative;
-  padding-left: 3.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 3.5rem;
   line-height: 1.5;
 }
 
@@ -114,6 +116,12 @@ body.light-mode {
   text-decoration-color: var(--accent);
 }
 
+.project-title a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
 .project-meta {
   font-size: 0.9rem;
   color: var(--muted);
@@ -139,4 +147,36 @@ body.light-mode {
   display: inline-block;
   margin-top: 2.5rem;
   font-size: 0.95rem;
+}
+
+@media (max-width: 520px) {
+  .section-title {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .timeline {
+    padding-left: 2.6rem;
+  }
+
+  .timeline::before {
+    left: 2.6rem;
+  }
+
+  .timeline-item {
+    padding-left: 1.25rem;
+    padding-bottom: 1.75rem;
+  }
+
+  .timeline-connector {
+    left: -0.85rem;
+    width: 0.85rem;
+  }
+
+  .timeline-badge {
+    left: -2.6rem;
+    width: 1.75rem;
+    height: 1.75rem;
+    font-size: 0.85rem;
+  }
 }

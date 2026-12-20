@@ -3,27 +3,34 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#000000">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'">
-  <title>404 - Page Not Found</title>
-  <link rel="stylesheet" href="style.css">
+  <title>404 — Page Not Found</title>
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <script src="/theme-init.js"></script>
+  <link rel="stylesheet" href="/style.css">
 </head>
 
 <body>
   <header class="site-header">
-    <a href="index.html" class="header-logo" aria-label="Home">
-      <img src="assets/logo.png" class="logo-dark" alt="Logo">
-      <img src="assets/logo_invert.png" class="logo-light" alt="Logo">
+    <a href="/" class="header-logo" aria-label="Home">
+      <img src="/assets/logo.png" class="header-logo-img" width="35" height="40" alt="">
     </a>
 
-    <nav class="header-nav">
-      <a href="assets/VMNdlovu_CV.pdf" class="header-resume-link" aria-label="Resume">
-        <img src="assets/resume.svg" class="resume-icon" width="24" height="24" alt="Resume">
+    <nav class="header-nav" aria-label="Primary">
+      <a href="/projects.html" class="header-nav-link">Projects</a>
+
+      <a href="/assets/VMNdlovu_CV.pdf" class="header-resume-link" aria-label="Resume" title="Resume">
+        <img src="/assets/resume.svg" class="resume-icon" width="24" height="24" alt="">
       </a>
 
-      <button id="theme-toggle" aria-label="Toggle light mode" title="Toggle theme">
-        <img src="assets/sun.svg" class="icon-sun" width="24" height="24" alt="">
-        <img src="assets/moon.svg" class="icon-moon" width="24" height="24" alt="">
+      <button id="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false" title="Toggle theme">
+        <img src="/assets/sun.svg" class="icon-sun" width="24" height="24" alt="">
+        <img src="/assets/moon.svg" class="icon-moon" width="24" height="24" alt="">
       </button>
     </nav>
   </header>
@@ -31,9 +38,9 @@
   <main class="content">
     <h1 class="name">404</h1>
     <p>The page you're looking for doesn't exist.</p>
-    <p><a href="index.html" class="link">&larr; Back to home</a></p>
+    <p><a href="/" class="link">&larr; Back to home</a></p>
   </main>
 
-  <script src="script.js"></script>
+  <script src="/script.js"></script>
 </body>
 </html>
